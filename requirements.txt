@@ -1,28 +1,32 @@
-# J.A.R.V.I.S. AI Voice Assistant — Windows 10 & 11 Compatible Dependencies
+# J.A.R.V.I.S. 2.6.0 — Pinned Windows 10 & 11 Reproducible Dependencies (Python 3.11)
 # Uses sounddevice + numpy instead of PyAudio to avoid C++ compiler build errors on Windows.
+# Exact versions are pinned (including numpy<2 and moviepy 1.0.3) for reproducible installs
+# and MediaPipe / MoviePy API compatibility.
 
-PySide6>=6.7.0
-google-genai>=1.0.0
-SpeechRecognition>=3.10.4
-sounddevice>=0.4.7
-numpy>=1.26.0
-edge-tts>=6.1.12
-pyttsx3>=2.90
-python-pptx>=1.0.2
-Pillow>=10.0.0
-opencv-python>=4.9.0
-moviepy>=1.0.3
-psutil>=5.9.8
-requests>=2.31.0
-keyring>=25.2.0
-python-dotenv>=1.0.1
-python-docx>=1.1.0
-google-api-python-client>=2.140.0
-google-auth-oauthlib>=1.2.1
-google-auth-httplib2>=0.2.0
-pyautogui>=0.9.54
-fish-audio-sdk>=1.0.0
-mediapipe>=0.10.14
-pypdf>=4.0.0
-openpyxl>=3.1.0
-xlrd>=2.0.1
+PySide6==6.7.3
+google-genai==1.0.0
+SpeechRecognition==3.10.4
+sounddevice==0.4.7
+numpy==1.26.4
+edge-tts==6.1.12
+pyttsx3==2.90
+python-pptx==1.0.2
+Pillow==10.4.0
+opencv-python==4.10.0.84
+moviepy==1.0.3
+psutil==5.9.8
+requests==2.32.3
+keyring==25.2.1
+python-dotenv==1.0.1
+python-docx==1.1.2
+google-api-python-client==2.140.0
+google-auth-oauthlib==1.2.1
+google-auth-httplib2==0.2.0
+pyautogui==0.9.54
+fish-audio-sdk==1.0.0
+mediapipe==0.10.21
+pypdf==4.3.1
+openpyxl==3.1.5
+xlrd==2.0.1
+PyOpenGL==3.1.7  # GPU-accelerated OpenGL 3.3 Core GLSL PBR 3D Suit Lab rendering
+yt-dlp>=2024.12.0  # In-app online song audio streaming (no browser redirect)

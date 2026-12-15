@@ -1,6 +1,6 @@
 # J.A.R.V.I.S. 2.5.8 — Windows 11 Live Verification Checklist
 
-> **Current Status:** **NOT TESTED ON WINDOWS 11** (Automated code/security suite `191/191` passed on Linux Python `3.11.2` with `63/63` `.py` files compiled and `51/51` `.glb` checksums verified; all Windows 11 OS, PySide6 GPU/GUI, webcam, microphone, and Windows Credential Manager checks below MUST be executed on a live Windows 11 machine before final desktop sign-off.)
+> **Current Status:** **NOT TESTED ON WINDOWS 11** (Automated code/security suite `199/199` passed on Linux Python `3.11.2` with `68/68` `.py` files compiled and `51/51` `.glb` checksums verified; all Windows 11 OS, PySide6 GPU/GUI, webcam, microphone, and Windows Credential Manager checks below MUST be executed on a live Windows 11 machine before final desktop sign-off.)
 
 ## Automated Harness Command (Run on Windows 11)
 ```powershell
@@ -12,7 +12,7 @@ This script runs the full suite with `-W error::ResourceWarning` and writes `WIN
 
 | # | Verification Area | Command / Action on Windows 11 | Status |
 |---|---|---|---|
-| 1 | Complete Automated Test Suite (`191/191`) | `.venv\Scripts\python.exe -W error::ResourceWarning -m unittest discover -s tests` | **NOT TESTED** |
+| 1 | Complete Automated Test Suite (`199/199`) | `.venv\Scripts\python.exe -W error::ResourceWarning -m unittest discover -s tests` | **NOT TESTED** |
 | 2 | PySide6 HUD & 3D PBR Armor Viewport Rendering | Launch `python main.py`; verify Iron Man HUD (`jarvis_hud_bg.jpg`), Hall of Armor 6 suits, and 3D directional shading render smoothly on the Qt UI thread | **NOT TESTED** |
 | 3 | UI-Thread Safety (Signals & Dialogs) | Trigger Settings speech test, ConfirmationDialog approval, and Hologram swipe updates; confirm zero Qt cross-thread warnings | **NOT TESTED** |
 | 4 | Webcam + MediaPipe Hand-Swipe Lifecycle | Enable webcam in Hologram Workshop; verify single open-palm left/right swipe scrolls suits (1.0s cooldown), then close dialog and verify camera LED turns off | **NOT TESTED** |

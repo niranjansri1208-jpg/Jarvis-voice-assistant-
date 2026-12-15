@@ -1,23 +1,22 @@
-# J.A.R.V.I.S. 2.5.8 — Release Candidate Checklist
+# J.A.R.V.I.S. 2.6.0 — Release Candidate Checklist
 
-**Version:** `2.5.8` (`jarvis.__version__`)  
-**Release Status:** **RELEASE CANDIDATE — PENDING WINDOWS 11 LIVE HARDWARE SIGN-OFF**
+**Version:** `2.6.0` (`jarvis.__version__`)  
+**Release Status:** **RELEASE CANDIDATE — PENDING LIVE WINDOWS 10/11 HARDWARE & LIVE AI PROVIDER SIGN-OFF**
 
-## Completed & Verified (`PASSED` — 191 / 191 Automated Tests on Linux Python 3.11.2)
-- [x] **Universal File Attachment System (`PASSED`):** Modular `jarvis/core/attachments/` processors (PDF, DOCX, TXT, MD, RTF, XLSX, CSV, conditional XLS, PNG/JPG/WEBP, 8 code languages), dark HUD paperclip & drag-and-drop bar, ZIP-bomb/macro/path-traversal guards, untrusted-input framing, conversation isolation, local Ollama privacy guard, and guaranteed temp cleanup (`tests/test_attachments_2_5_8.py`: `12 / 12`).
-- [x] **Approval Authority Security (`PASSED`):** UI-thread-bound `TrustedHumanApprovalAuthority`, dialog-scoped `UIInteractionProof` (bare Booleans disabled), scope binding, short-lived single-use challenges, atomic token consumption (8-thread race verified), and optional out-of-process OS broker hook.
-- [x] **Shopping Agent Data Integrity (`PASSED`):** Explicit `OrderStatus` lifecycle (`PENDING`, `CHECKOUT_OPENED`, `USER_CONFIRMED`, `CANCELLED`), unique checkout `snapshot_id`, snapshot-scoped cart deduction preserving post-checkout additions/quantities, repeated/concurrent confirmation & cancellation guards, order reference validation, and zero payment credential storage.
-- [x] **Mission Execution Integrity & Security (`PASSED`):** `MissionState.VERIFICATION_FAILED`, mission `idempotency_key`, active subprocess termination on cancel, stale-callback protection, `is_safe_http_url()` untrusted URI blocking, and AST-verified zero `shell=True` / `eval()` / `exec()`.
-- [x] **Filesystem, Archive & SQLite Hygiene (`PASSED`):** `SecureFilesystemGuard`, `validate_and_extract_archive()` (Zip-Slip/Tar-Slip protection), atomic SHA-256 writes, and zero SQLite `ResourceWarning`s (`contextlib.closing`).
-- [x] **OAuth & Secret Redaction (`PASSED`):** Least-privilege scopes, `RLock` concurrent refresh, full disconnect cleanup, and `sanitize_secret_text()` across logs, errors, and mission history.
-- [x] **Holographic 3D Armor & Hand-Swipe Scrolling (`PASSED`):** 51/51 binary glTF 2.0 PBR (`.glb`) assets SHA-256 validated with per-vertex `NORMAL` vectors, pure 3D directional-lit viewport, 6-suit Hall of Armor, open-palm `SWIPE_RIGHT`/`SWIPE_LEFT` suit scrolling with 1.0s cooldown and `mirror_swipe`.
-- [x] **Video Editing & Pro Album Studio (`PASSED`):** Premiere Pro auto-apply, CapCut search-and-drag, render directory isolation, invalid action & closed-app handling, Photoshop `charIDToTypeID` ExtendScript fix, and Pro 300 DPI Layered Album Studio.
-- [x] **Full Regression Suite & Test Isolation (`PASSED`):** **191 / 191 PASSED** (`python3 -W error::ResourceWarning -m unittest discover -s tests`), `63 / 63` `.py` files compiled cleanly, 0 failed, 0 errors, 0 `ResourceWarning`s, isolated temporary `snapshot_dir` in `TestVisionAndAutonomousOperation`.
+## Completed & Verified (`PASSED` — 222 / 222 Automated Tests on Linux Python 3.11.2)
+- [x] **Cinematic Armor Engine 2.6.0 (`PASSED`):** Modern OpenGL 3.3 Core GLSL Cook-Torrance PBR shader pipeline (zero legacy `glBegin`/`glEnd`), VAO/VBO/EBO, FBO directional shadow pass, studio IBL reflections, ACES tone mapping, `51 / 51` high-detail anatomical `.glb` PBR textured assets (`7,740` triangles, `102` embedded PNG textures), smooth staggered assembly, nanotech morph wave, accurate backend reporting, and automatic `CPU_QPAINTER_FALLBACK` (`tests/test_cinematic_armor_2_6.py`: `4/4`, `tests/test_gpu_renderer_integration.py`: `5/5`).
+- [x] **Stark Holographic Suit Lab & Armory Marketplace (`PASSED`):** 7 distinct built-in suits, 34-item `.glb` Stark Armory Store, Custom Suit Workshop (create/save/load/duplicate/customize), per-object Hybrid Hand + Mouse interaction, floating panel drag/resize, and camera-disconnect fallback (`tests/test_stark_suit_lab.py`: `4/4`, `tests/test_final_interaction_engine.py`: `6/6`, `tests/test_armory_store_and_real_suits.py`: `3/3`).
+- [x] **Live Visual File Editor & 112×112 Circle Mode (`PASSED`):** Natural-language open-and-edit commands for `.docx` and text/code files (including OneDrive folders), live visual editing dialog, `112×112` glowing Circle Orb mode, safe `python-docx` in-place replacement preserving formatting, and `.bak` backup creation (`tests/test_live_file_editor_and_circle_mode.py`: `4/4`).
+- [x] **Universal File Attachment System (`PASSED`):** PDF, DOCX, TXT, MD, RTF, XLSX, CSV, conditional XLS, PNG/JPG/WEBP, 8 code languages, ZIP-bomb/macro/path-traversal guards, untrusted-input framing, conversation isolation, local Ollama privacy guard, and guaranteed temp cleanup (`tests/test_attachments_2_5_8.py`: `12/12`).
+- [x] **Consolidated 2.6.0 Security Audit (`PASSED`):** Zero `shell=True`, zero raw `eval()`/`exec()`, zero `pickle`/unsafe YAML, zero hardcoded API keys, UI-thread-bound `TrustedHumanApprovalAuthority`, `SecureFilesystemGuard`, Zip-Slip/Tar-Slip protection, `is_safe_http_url()`, snapshot-bound `ShoppingAgent`, and secret redaction. See `SECURITY_AUDIT_2_6_0.md`.
+- [x] **Release Documentation Updated to 2.6.0 (`PASSED`):** Updated `README.md`, `RELEASE_NOTES_2_6_0.md`, `SECURITY_AUDIT_2_6_0.md`, `TEST_REPORT_2_6.md`, `WINDOWS_11_VERIFICATION_CHECKLIST_2_6.md`, and `RELEASE_CHECKLIST.md`.
+- [x] **Full Regression Suite & Compilation (`PASSED`):** **222 / 222 PASSED** (`python3 -W error::ResourceWarning -W error::SyntaxWarning -m unittest discover -s tests`), `72 / 72` `.py` files compiled cleanly, `0` failed, `0` errors, `0` warnings.
 
-## Pending Live Windows 11 Execution (`NOT TESTED` — Required Before Production Sign-Off)
-- [ ] **Windows 11 Setup & Validation Harness:** Run `setup_windows11.bat` and `.venv\Scripts\python.exe scripts\validate_windows_release.py` on Windows 11 to generate `WINDOWS_11_LIVE_VALIDATION_RESULT.md`.
-- [ ] **Live PySide6 GUI & 3D Armor Rendering:** Launch `launch_jarvis.bat`, verify Iron Man HUD, duplicate-dialog prevention, and 51-GLB Holographic Armor viewport.
-- [ ] **Live Webcam & MediaPipe Hand-Swipe / Pinch Assembly:** Verify physical webcam tracking, open-palm suit swipes, pinch/grab/snap, and clean camera release on close.
-- [ ] **Live Microphone & Voice Pipeline:** Verify clap wake-up, *"Wake up Jarvis"*, STT, TTS playback, and USB microphone disconnect recovery.
-- [ ] **Live Google OAuth (Test Account):** Verify browser consent flow, Windows Credential Manager storage, Gmail/Calendar operations, and Disconnect cleanup.
-- [ ] **Live Clean Shutdown:** Trigger **Quit Completely** from the system tray and confirm zero hangs or orphan processes.
+## Pending Live Windows 10/11 & Provider Execution (`NOT TESTED` — Required Before Final Sign-Off)
+- [ ] **Windows 10/11 Installation & Compatibility:** Run `setup_windows11.bat` and `.venv\Scripts\python.exe scripts\validate_windows_release.py` on Windows 10/11.
+- [ ] **Actual Windows Desktop Startup & Clean Shutdown:** Launch `launch_jarvis.bat`, verify Stark HUD, and confirm **Quit Completely** exits with zero orphan `python.exe` processes.
+- [ ] **Physical GPU OpenGL 3.3 GLSL PBR Rendering:** Verify live `GPU_OPENGL_33_GLSL_PBR` shader compilation, FBO shadow pass, and real `GL_RENDERER` / `GL_VERSION` on physical GPU hardware.
+- [ ] **Physical Webcam & MediaPipe Hand Tracking:** Verify live landmarks, open-palm suit swipes, pinch-drag, and clean camera release on close.
+- [ ] **Physical Microphone & Voice Lifecycle:** Verify `sounddevice` input stream, clap + *"Wake up Jarvis"*, TTS playback, and clean stream shutdown.
+- [ ] **Windows Credential Manager (`WinVaultKeyring`):** Verify live OS vault storage/retrieval/deletion and NTFS ACL hardening.
+- [ ] **Live AI Providers:** Verify live API connectivity and configured models (`scripts\validate_windows_release.py --check-providers`).

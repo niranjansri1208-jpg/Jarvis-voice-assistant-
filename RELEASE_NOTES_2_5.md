@@ -5,7 +5,7 @@
 - **Modular Attachment Engine (`jarvis/core/attachments/`):** Implemented `file_validator.py`, `document_processor.py`, `spreadsheet_processor.py`, `image_processor.py`, `attachment_context.py`, and lazy-executor `attachment_manager.py`.
 - **Supported Formats:** Documents (PDF, DOCX, TXT, Markdown, RTF), Spreadsheets (XLSX, CSV, conditional XLS via `xlrd`), Images (PNG, JPG/JPEG, WEBP with EXIF stripping), and Programming files (PY, JS, TS, HTML, CSS, JSON, XML, SQL).
 - **Multi-Provider AI & Privacy Integration (`jarvis/core/ai_brain.py`, `jarvis/core/command_router.py`):** Full support across OpenAI, Anthropic, Gemini, OpenRouter, Groq, DeepSeek, NVIDIA, Ollama, and Custom providers with vision payloads where supported, extracted-text fallback, and strict local-only Ollama privacy (`allow_cloud_fallback=False`).
-- **Security Hardening & Regression Verification:** Extension/MIME/magic-byte validation, path traversal & symlink blocking, ZIP-bomb & VBA macro detection, zero code/macro execution, untrusted-input prompt delimiters, conversation-scoped isolation, and guaranteed temp file cleanup. Verified **191 / 191 PASSED** (`-W error::ResourceWarning -W error::SyntaxWarning`), `63 / 63` Python files compiled, `51 / 51` GLB checksums verified. Live Windows 11 checks remain `NOT TESTED`.
+- **Security Hardening & Regression Verification:** Extension/MIME/magic-byte validation, path traversal & symlink blocking, ZIP-bomb & VBA macro detection, zero code/macro execution, untrusted-input prompt delimiters, conversation-scoped isolation, and guaranteed temp file cleanup. Verified **199 / 199 PASSED** (`-W error::ResourceWarning -W error::SyntaxWarning`), `67 / 67` Python files compiled, `51 / 51` GLB checksums verified. Live Windows 11 checks remain `NOT TESTED`.
 
 ## [2.5.7] — Windows Validation Accuracy
 - **Strict WinVaultKeyring Verification (`scripts/validate_windows_release.py`):** Explicitly requires `WinVaultKeyring` (rejecting arbitrary/plaintext/fake backends with `FAILED`), tests set/get/delete, guarantees `delete_password` cleanup in `finally:` even on failure, and verifies post-delete removal.
@@ -52,3 +52,23 @@
 - Added explicit `OrderStatus` tracking (`PENDING`, `CHECKOUT_OPENED`, `USER_CONFIRMED`, `CANCELLED`), cart preservation during open checkout, and `CommandRouter` order lifecycle commands.
 - Added `is_safe_http_url()` and hardened `ComputerController.open_website()` against non-HTTP URI schemes.
 - Regenerated all 51 `.glb` assets with glTF 2.0 per-vertex `NORMAL` vectors and PBR `pbrMetallicRoughness` materials + upgraded `Armor3DViewportWidget` with directional Lambertian & metallic rim shading.
+
+---
+
+### Stark Armory Store, New Interactive Buttons & Real Suits 3D Mode
+- **Real Suits 3D Metallic Renderer (`jarvis/core/armor_assembly.py`, `jarvis/ui/hologram_experience.py`)**:
+  - Defaults the 3D Suit Lab viewport to **Real Suit Mode (`🛡️ Real Suit`)** with opaque multi-zone metallic armor paint (primary crimson/steel plates, gold-titanium faceplate/biceps/thighs/abdomen, dark titanium joints, crisp panel seams, high-gloss Blinn-Phong metallic specular highlights, and glowing Arc Reactor, eyes, and repulsors) tailored to all 7 suits (`MARK I`, `MARK III`, `MARK VII`, `MARK XLII`, `MARK XLIV`, `MARK L`, `MARK LXXXV`).
+  - One-click toggle between **`🛡️ Real Suit`** and **`🔷 Hologram`** projection mode.
+- **Stark Armory Store (`jarvis/core/armory_store.py`, 9th Floating Panel `armory_store`)**:
+  - 18 iconic Iron Man items across **Weapons (9)**, **Defense (4)**, **Propulsion (3)**, and **Tactical (2)** with Stark Credits (`25,000 CR`, 4 starter items unlocked).
+  - **Grab & Use Workflow**: Click **`✋ Grab to 3D`** to spawn any item as a glowing 3D holo-module in the workshop, then **grab and drag it onto the suit with Mouse Left-Drag OR Hand Pinch** to snap & equip it, or use **`⚡ Equip`**, **`🔥 Use / Fire`**, **`✕ Unequip`**, and top-bar **`🔥 Use Equipped`** to trigger live 3D weapon, shield, blade, missile, lightning, flame, and thruster FX.
+
+### Custom Suit Workshop & 34-Item GLB Marketplace
+- **Dedicated Create New Suit, Duplicate & Customize Buttons (`jarvis/core/suit_workshop.py`)**: Create, save, load, duplicate, and customize Iron Man suits (`custom_suits.json` persistence, custom metallic colors, proportions, power cores, and saved loadouts).
+- **34-Item Armor-Piece Marketplace with Real 3D GLB Previews (`jarvis/core/armory_store.py`, `jarvis/ui/gpu_viewport.py`)**: 34 individual armor plates, weapons, shields, propulsion units, and tactical upgrades — every item mapped to a real `.glb` file with a live rotating 3D GLB preview (`GlbPreview3DWidget`), Hand Pinch & Mouse Drag pickup, and automatic attachment to the exact body position.
+- **GPU-Accelerated OpenGL Renderer & Smooth Hologram-to-Solid Morph (`jarvis/ui/gpu_viewport.py`, `jarvis/ui/hologram_experience.py`)**: Hardware `QOpenGLWidget` + `PyOpenGL` metallic Blinn-Phong renderer with automatic `QPainter` fallback and smooth `solid_morph` (`0.0` ↔ `1.0`) hologram-to-solid-armor transformation.
+
+### GPU OpenGL Renderer Integration Fix (`jarvis/ui/gpu_viewport.py`, `jarvis/ui/hologram_experience.py`)
+- **Mounted Hardware OpenGL Viewport (`GpuOpenGLArmorCanvas`):** Mounted directly inside `Armor3DViewportWidget` and `GlbPreview3DWidget` with `WA_TransparentForMouseEvents`, depth buffering (`GL_DEPTH_TEST`/`GL_LEQUAL`), perspective projection (`gluPerspective`/`glFrustum`), 3-point metallic studio lighting (`GL_LIGHT0/1/2`), and metallic Blinn-Phong `GL_SPECULAR`/`GL_SHININESS`/`GL_EMISSION` shading across all **51 `.glb` armor assets** and **34 `.glb` store items**.
+- **Smooth Hologram-to-Solid Morph & Camera Controls:** Connected `solid_morph` (`0.0` ↔ `1.0`) and camera orbit/pan/zoom directly to OpenGL material/depth/transform state, skipping CPU polygon rasterization when GPU rendering is active while preserving `_projected_centers` and Hybrid Hand + Mouse interaction.
+- **Automatic CPU Fallback & Honest Runtime Reporting:** `renderer_backend` reports `GPU_OPENGL_ACTIVE` **only** after `initializeGL()` succeeds and `paintGL()` completes a real frame; any init or runtime OpenGL failure automatically falls back to `CPU_QPAINTER_FALLBACK`. Verified **199 / 199 PASSED** (`194` existing + `5` new GPU renderer integration tests using deterministic `_MockGL`), `68 / 68` Python files compiled, `51 / 51` `.glb` checksums verified. Live Windows 11 hardware GPU verification remains `NOT TESTED` until executed on Windows 11.

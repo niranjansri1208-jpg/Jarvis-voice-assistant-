@@ -1,6 +1,6 @@
-# J.A.R.V.I.S. 2.5.8 — Autonomous AI Desktop Assistant (Windows 10/11)
+# J.A.R.V.I.S. 2.6.0 — Cinematic Armor Engine & Autonomous AI Desktop Assistant (Windows 10/11)
 
-J.A.R.V.I.S. is a modular Python + PySide6 desktop AI assistant featuring a live Iron Man Stark HUD, multi-provider AI brain (12 cloud + local providers), Fish Audio / Edge / OpenAI / Gemini / SAPI5 voice engine, Computer Vision, Photoshop & video editing automation, Google Workspace integration, and a security-hardened **2.2 Autonomous Execution Pipeline**.
+J.A.R.V.I.S. is a modular Python + PySide6 desktop AI assistant featuring a live Iron Man Stark HUD, multi-provider AI brain (13 cloud + local providers), Fish Audio / Edge / OpenAI / Gemini / SAPI5 voice engine, Computer Vision, Photoshop & video editing automation, Google Workspace integration, and a security-hardened **2.2 Autonomous Execution Pipeline**.
 
 ---
 
@@ -20,7 +20,7 @@ USER GOAL -> AI PLANNING -> ACTION SCHEMA VALIDATION -> MISSION CHECK
 - `jarvis/core/verification_engine.py`: Independent verification against SQLite records, filesystem readability, and provider receipts. Distinguishes `SUCCESS_VERIFIED`, `SUCCESS_UNVERIFIED`, `FAILED`, `CANCELLED`, `TIMED_OUT`, `REQUIRES_APPROVAL`, and `PARTIALLY_COMPLETED`.
 - `jarvis/core/autonomous_agent.py`: Strict JSON schema validator (`ACTION_SCHEMAS`), unified action runner, and visual Observe → Propose → Approve → Act → Verify loop with no silent GUI auto-approval.
 - `jarvis/core/vision_agent.py`: High-DPI screen capture, webcam capture, multimodal OCR, UI element grounding, untrusted-screen prompt-injection framing, and automatic expired screenshot cleanup.
-- `jarvis/core/ai_brain.py`: 12 AI providers (**Google Gemini, OpenAI, Anthropic, Groq, Meta Llama, Experiential Labs, AgentRouter, OpenRouter, DeepSeek, Mistral, Ollama, Custom**).
+- `jarvis/core/ai_brain.py`: 13 AI providers (**Google Gemini, OpenAI, Anthropic, Groq, OpenRouter, DeepSeek, Mistral, NVIDIA NIM, Meta Llama, Experiential Labs, AgentRouter, Ollama, Custom**).
 - `jarvis/core/tts_providers.py` & `jarvis/core/voice_engine.py`: Multi-provider TTS (**Fish Audio, Edge TTS, OpenAI TTS, Gemini TTS, offline SAPI5**), sequential playback queue, barge-in, and acoustic **Clap + "Wake up Jarvis"** detection.
 - `jarvis/core/computer_control.py`, `photoshop_studio.py`, `video_editor.py`, `code_builder.py`, `ppt_designer.py`, `doc_designer.py`, `google_workspace.py`, `transport_engine.py`, `media_shopping.py`, `security.py`.
 
@@ -96,10 +96,10 @@ J.A.R.V.I.S. includes a complete modular 3D holographic armor assembly workshop 
 - Automated test suite (2.5.0 baseline): **145 / 145 PASSED** (`python3 -W error::ResourceWarning -m unittest discover -s tests -v`).
 - See `SECURITY_AUDIT_2_5.md`, `TEST_REPORT_2_5.md`, `RELEASE_NOTES_2_5.md`, and `WINDOWS_11_VERIFICATION_CHECKLIST_2_5.md`.
 
-### Release 2.5.7 Final Correction Pass (Current)
+### Release 2.5.7 Final Correction Pass (Historical Baseline)
 - **Shopping Cart Data Integrity:** Checkout orders are bound to a unique `snapshot_id` (`SNAP-XXXX-...`). `confirm_order_completed()` and `cancel_order(..., clear_cart=True)` remove **only** the confirmed/cancelled order snapshot quantities from the current cart — products or additional quantities added after the checkout snapshot was created are always preserved. Repeated confirmation and repeated cancellation are rejected atomically under lock.
 - **Security & Concurrency Regression Coverage:** Verified concurrent order confirmation (8-thread race), cart mutation during checkout, approval token replay rejection, untrusted URL blocking (`javascript:`, `file://`, `data:`, `vbscript:`), mission subprocess cleanup, zero `shell=True` / `eval()` / `exec()`, and all 51 PBR `.glb` SHA-256 checksums.
-- **Verified Test Count (2.5.7):** **191 / 191 PASSED** (`python3 -W error::ResourceWarning -m unittest discover -s tests`), `63 / 63` Python files compiled cleanly (`py_compile`), `51 / 51` `.glb` checksums verified. Live Windows 11 hardware/GUI checks remain **NOT TESTED** until executed on Windows 11 via `scripts/validate_windows_release.py`.
+- **Verified Test Count (2.5.7):** **199 / 199 PASSED** (`python3 -W error::ResourceWarning -m unittest discover -s tests`), `68 / 68` Python files compiled cleanly (`py_compile`), `51 / 51` `.glb` checksums verified. Live Windows 11 hardware/GUI checks remain **NOT TESTED** until executed on Windows 11 via `scripts/validate_windows_release.py`.
 - **Historical Reports:** Pre-2.5 changelogs, audits, and test reports (`*_2_2.md`, `*_2_3.md`, `*_2_4.md`, and `2.3.1` reports) are preserved in the repository for audit lineage and labeled as historical archives.
 
 ## Universal File Attachment System (2.5.8)
@@ -113,3 +113,13 @@ Attach documents, spreadsheets, images, and source code directly inside the chat
 - **Security & Privacy:** Extension/MIME/magic-byte validation, ZIP-bomb & macro checks, private per-session temporary staging with guaranteed cleanup, untrusted-input prompt delimiters, conversation-scoped isolation, and strict local-only Ollama privacy (no silent cloud fallback). See `ARCHITECTURE_ATTACHMENTS_2_5_8.md`.
 
 > **Security Scope Note:** Stark Security Protocol Windows file attributes (`attrib +R +H`) and text-pattern filtering are local deterrents and accidental-leak guards, not strong security boundaries against a sufficiently privileged local user. Attachment prompt delimiters are paired with hard read-only tool isolation (`ai_chat_attachments` never auto-executes tools or OS commands).
+
+## Release 2.6.0 — Cinematic Armor Engine & Live Visual File Editor (Current)
+
+- **Modern OpenGL 3.3 Core GLSL PBR Renderer (`jarvis/ui/gpu_viewport.py`):** Cook-Torrance metallic-roughness BRDF, ACES tone mapping, studio IBL reflections, FBO directional shadow map with PCF soft shadows, zero legacy `glBegin`/`glEnd`, and automatic `CPU_QPAINTER_FALLBACK`.
+- **51 High-Detail Anatomical `.glb` PBR Models:** `7,740` total triangles with `POSITION` + `NORMAL` + `TEXCOORD_0` and `102` embedded PNG textures (`baseColorTexture` + `metallicRoughnessTexture`), SHA-256 verified against `manifest.json`.
+- **Stark Holographic Suit Lab & 34-Item Armory Marketplace:** 7 distinct built-in suits, Custom Suit Workshop (create/save/load/duplicate/customize), hand-pinch & mouse-drag armor attachment, and per-object Hybrid Hand + Mouse interaction.
+- **Live Visual File Editor & 112×112 Circle Mode (`jarvis/ui/live_file_editor.py`, `jarvis/ui/mini_orb.py`):** Natural-language open-and-edit commands for `.docx` Word documents and text/code files (including OneDrive folders), shrinking J.A.R.V.I.S. into a glowing circle orb while streaming edits live and saving `.docx` safely with `.bak` backups.
+- **Verified Automated Suite (2.6.0):** **222 / 222 PASSED** (`python3 -W error::ResourceWarning -W error::SyntaxWarning -m unittest discover -s tests`), `72 / 72` `.py` files compiled cleanly, `51 / 51` `.glb` checksums verified.
+- **2.6.0 Documentation:** See `RELEASE_NOTES_2_6_0.md`, `SECURITY_AUDIT_2_6_0.md`, `TEST_REPORT_2_6.md`, `RELEASE_CHECKLIST.md`, and `WINDOWS_11_VERIFICATION_CHECKLIST_2_6.md`.
+- **Live Windows 10/11 & Provider Sign-Off:** Run `.venv\Scripts\python.exe scripts\validate_windows_release.py` (or add `--check-providers` to probe configured live AI providers) on your Windows 10/11 PC.

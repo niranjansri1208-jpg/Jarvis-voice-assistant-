@@ -1,0 +1,1386 @@
+{
+  "system": "J.A.R.V.I.S. 2.6 \u2014 Cinematic Armor Engine (Anatomical PBR glTF 2.0 Assets)",
+  "format": "glTF 2.0 binary (.glb), Y-up anatomical humanoid coordinates, POSITION + NORMAL + TEXCOORD_0 + PBR metallicRoughness + embedded PNG textures, SHA-256 verified",
+  "asset_notice": "All 51 bundled .glb files are original high-detail anatomical glTF 2.0 PBR meshes with per-vertex normals, UVs, metallic-roughness materials, and embedded brushed-alloy PNG textures.",
+  "total_components": 51,
+  "total_triangles": 7740,
+  "components": [
+    {
+      "component_id": "torso_chest_front",
+      "display_name": "Front Chest Armor",
+      "section": "TORSO",
+      "expected_file": "torso_chest_front.glb",
+      "sha256": "4ab63151968466fc9c3ea40bbe1c1fca0fcc625a454b9819766bd4e1b857c051",
+      "vertices": 112,
+      "triangles": 220,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": null,
+      "target_position": [
+        0.0,
+        0.72,
+        0.08
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "torso_arc_reactor",
+      "display_name": "Arc Reactor Housing",
+      "section": "TORSO",
+      "expected_file": "torso_arc_reactor.glb",
+      "sha256": "755d8cebc0e2330e9a2a789c777e9ce9e9ce0b66c46f868a52740e4038b06354",
+      "vertices": 121,
+      "triangles": 264,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "torso_chest_front",
+      "target_position": [
+        0.0,
+        0.75,
+        0.21
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "torso_back_armor",
+      "display_name": "Back Armor",
+      "section": "TORSO",
+      "expected_file": "torso_back_armor.glb",
+      "sha256": "bcccd7323768ea266536eaeea9adb2c11b91dfbef62336af13fd32dea0925e44",
+      "vertices": 58,
+      "triangles": 112,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "torso_chest_front",
+      "target_position": [
+        0.0,
+        0.72,
+        -0.14
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "torso_shoulder_conn_left",
+      "display_name": "Left Shoulder Connector",
+      "section": "TORSO",
+      "expected_file": "torso_shoulder_conn_left.glb",
+      "sha256": "459798c18cfead6bc707f96610af696e4d85fbe8e3ca8eb45171bd37b0b5a196",
+      "vertices": 92,
+      "triangles": 180,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "torso_chest_front",
+      "target_position": [
+        -0.36,
+        0.9,
+        0.0
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "torso_shoulder_conn_right",
+      "display_name": "Right Shoulder Connector",
+      "section": "TORSO",
+      "expected_file": "torso_shoulder_conn_right.glb",
+      "sha256": "139fd4e1bf3b8f198ea73c1e44ba76283e028c40b8308c7daf8f303751348556",
+      "vertices": 92,
+      "triangles": 180,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "torso_chest_front",
+      "target_position": [
+        0.36,
+        0.9,
+        0.0
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "torso_abdomen",
+      "display_name": "Abdomen Armor",
+      "section": "TORSO",
+      "expected_file": "torso_abdomen.glb",
+      "sha256": "a91e5e18970e0119effd9dca85a0dff994972031f3c7d926b31e90b29f94964a",
+      "vertices": 102,
+      "triangles": 200,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "torso_chest_front",
+      "target_position": [
+        0.0,
+        0.34,
+        0.02
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "head_helmet",
+      "display_name": "Helmet Crown",
+      "section": "HEAD",
+      "expected_file": "head_helmet.glb",
+      "sha256": "bfe820bbd9353f5d5f72cce73b2c66cbe224327a8cf00cf0d24027937566703a",
+      "vertices": 134,
+      "triangles": 264,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "torso_chest_front",
+      "target_position": [
+        0.0,
+        1.24,
+        0.0
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "head_faceplate",
+      "display_name": "Faceplate",
+      "section": "HEAD",
+      "expected_file": "head_faceplate.glb",
+      "sha256": "10d729ee243cf3acac3c5e89f522819dc46fbffcb2d76f69073af9e1e874008c",
+      "vertices": 92,
+      "triangles": 180,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "head_helmet",
+      "target_position": [
+        0.0,
+        1.24,
+        0.17
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "head_jaw",
+      "display_name": "Jaw Section",
+      "section": "HEAD",
+      "expected_file": "head_jaw.glb",
+      "sha256": "610c779c88aab05ff82389c6ec99ae1efc69d54c85df538ffcfc012e61ae4ff0",
+      "vertices": 58,
+      "triangles": 112,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "head_helmet",
+      "target_position": [
+        0.0,
+        1.09,
+        0.11
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "head_neck",
+      "display_name": "Neck Collar Assembly",
+      "section": "HEAD",
+      "expected_file": "head_neck.glb",
+      "sha256": "0b87d25029ca978bdcbbf66105a137ca5cb8b34b59255d3f0e2bed06c8cd9d56",
+      "vertices": 92,
+      "triangles": 180,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "torso_chest_front",
+      "target_position": [
+        0.0,
+        1.01,
+        0.0
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "head_eye_left",
+      "display_name": "Left Eye Optic",
+      "section": "HEAD",
+      "expected_file": "head_eye_left.glb",
+      "sha256": "a8826266b43a27d75648ccf26702602f2e7dcf709ca88814f5d8c295c5f34790",
+      "vertices": 58,
+      "triangles": 112,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "head_faceplate",
+      "target_position": [
+        -0.065,
+        1.27,
+        0.2
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "head_eye_right",
+      "display_name": "Right Eye Optic",
+      "section": "HEAD",
+      "expected_file": "head_eye_right.glb",
+      "sha256": "7ad62fc664eb3267988957c4fa80f852e39422912d7834e353de2e9f136faeaa",
+      "vertices": 58,
+      "triangles": 112,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "head_faceplate",
+      "target_position": [
+        0.065,
+        1.27,
+        0.2
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "head_rear_shell",
+      "display_name": "Rear Helmet Shell",
+      "section": "HEAD",
+      "expected_file": "head_rear_shell.glb",
+      "sha256": "7efeee5a2af3f6d51480cbbe1ff6b972241fdcf3203511e7f85ee6e85e872823",
+      "vertices": 58,
+      "triangles": 112,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "head_helmet",
+      "target_position": [
+        0.0,
+        1.24,
+        -0.15
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "arm_shoulder_left",
+      "display_name": "Left Shoulder Armor",
+      "section": "ARMS",
+      "expected_file": "arm_shoulder_left.glb",
+      "sha256": "77a913a4d621a64191267df61a99e479773c26bc38f30fbc3861c03eda4011b2",
+      "vertices": 92,
+      "triangles": 180,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "torso_shoulder_conn_left",
+      "target_position": [
+        -0.48,
+        0.88,
+        0.0
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "arm_shoulder_right",
+      "display_name": "Right Shoulder Armor",
+      "section": "ARMS",
+      "expected_file": "arm_shoulder_right.glb",
+      "sha256": "4c048eb205cf46b43f0005887e221113e54f1f52f5dd84d03f7924f8e1b51515",
+      "vertices": 92,
+      "triangles": 180,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "torso_shoulder_conn_right",
+      "target_position": [
+        0.48,
+        0.88,
+        0.0
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "arm_upper_left",
+      "display_name": "Left Upper Arm Armor",
+      "section": "ARMS",
+      "expected_file": "arm_upper_left.glb",
+      "sha256": "d3b44f36b69e146a2f8e4ecb8919426b5fce88d3e65c34c8da1a307bc77c9849",
+      "vertices": 92,
+      "triangles": 180,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "arm_shoulder_left",
+      "target_position": [
+        -0.54,
+        0.6,
+        0.0
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "arm_upper_right",
+      "display_name": "Right Upper Arm Armor",
+      "section": "ARMS",
+      "expected_file": "arm_upper_right.glb",
+      "sha256": "05cf05ec6e827c4b037b3850fe3560afd906da0aad81807e3514668cdf808f21",
+      "vertices": 92,
+      "triangles": 180,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "arm_shoulder_right",
+      "target_position": [
+        0.54,
+        0.6,
+        0.0
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "arm_elbow_left",
+      "display_name": "Left Elbow Component",
+      "section": "ARMS",
+      "expected_file": "arm_elbow_left.glb",
+      "sha256": "647994b386c9af938fa8fabe5a2f9c10ae707b00b7404349fd4a1e11392740b4",
+      "vertices": 58,
+      "triangles": 112,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "arm_upper_left",
+      "target_position": [
+        -0.56,
+        0.38,
+        0.0
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "arm_elbow_right",
+      "display_name": "Right Elbow Component",
+      "section": "ARMS",
+      "expected_file": "arm_elbow_right.glb",
+      "sha256": "547f9e4d92199493c11b609872d05433b73aab923a97cda0436d4b7053ba2037",
+      "vertices": 58,
+      "triangles": 112,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "arm_upper_right",
+      "target_position": [
+        0.56,
+        0.38,
+        0.0
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "arm_forearm_left",
+      "display_name": "Left Forearm Armor",
+      "section": "ARMS",
+      "expected_file": "arm_forearm_left.glb",
+      "sha256": "97ff199dc1821a4d5d36baf6f63a836282323b5f8fe95995f78bb6774f841533",
+      "vertices": 92,
+      "triangles": 180,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "arm_elbow_left",
+      "target_position": [
+        -0.58,
+        0.14,
+        0.02
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "arm_forearm_right",
+      "display_name": "Right Forearm Armor",
+      "section": "ARMS",
+      "expected_file": "arm_forearm_right.glb",
+      "sha256": "46327fae2a7f645776dd6c95d02fffab693bf89a400f4a96068e67065811be18",
+      "vertices": 92,
+      "triangles": 180,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "arm_elbow_right",
+      "target_position": [
+        0.58,
+        0.14,
+        0.02
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "arm_wrist_left",
+      "display_name": "Left Wrist Component",
+      "section": "ARMS",
+      "expected_file": "arm_wrist_left.glb",
+      "sha256": "ddc51062298811fc0384b526083f90ada7eb5e233e53e2918406c8816935a576",
+      "vertices": 58,
+      "triangles": 112,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "arm_forearm_left",
+      "target_position": [
+        -0.6,
+        -0.06,
+        0.03
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "arm_wrist_right",
+      "display_name": "Right Wrist Component",
+      "section": "ARMS",
+      "expected_file": "arm_wrist_right.glb",
+      "sha256": "0112bdeb3e4d9c2a34369bf7ee99f4b3785768c272ee219bae0812467106cf9a",
+      "vertices": 58,
+      "triangles": 112,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "arm_forearm_right",
+      "target_position": [
+        0.6,
+        -0.06,
+        0.03
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "hand_palm_left",
+      "display_name": "Left Palm Gauntlet",
+      "section": "HANDS",
+      "expected_file": "hand_palm_left.glb",
+      "sha256": "e0800028067fbf5ee042541274dcf6e712f25a49edb2752b1a9aeae4ee6a932c",
+      "vertices": 58,
+      "triangles": 112,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "arm_wrist_left",
+      "target_position": [
+        -0.62,
+        -0.17,
+        0.04
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "hand_palm_right",
+      "display_name": "Right Palm Gauntlet",
+      "section": "HANDS",
+      "expected_file": "hand_palm_right.glb",
+      "sha256": "aa8efc2c3ee95d8a4a05700d27b1460942a881a5468d5f7c5d224c81e56ba575",
+      "vertices": 58,
+      "triangles": 112,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "arm_wrist_right",
+      "target_position": [
+        0.62,
+        -0.17,
+        0.04
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "hand_repulsor_left",
+      "display_name": "Left Palm Repulsor",
+      "section": "HANDS",
+      "expected_file": "hand_repulsor_left.glb",
+      "sha256": "f3ba8da07a154cf3789b644d3ad8580536adfda607d00afae0d6a19e58554615",
+      "vertices": 121,
+      "triangles": 264,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "hand_palm_left",
+      "target_position": [
+        -0.62,
+        -0.17,
+        0.09
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "hand_repulsor_right",
+      "display_name": "Right Palm Repulsor",
+      "section": "HANDS",
+      "expected_file": "hand_repulsor_right.glb",
+      "sha256": "1c9b4125dadc80e7bcca069852150587a98baff0d6329f3ddc4be6eb49b56515",
+      "vertices": 121,
+      "triangles": 264,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "hand_palm_right",
+      "target_position": [
+        0.62,
+        -0.17,
+        0.09
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "hand_thumb_left",
+      "display_name": "Left Thumb Armor",
+      "section": "HANDS",
+      "expected_file": "hand_thumb_left.glb",
+      "sha256": "2cca5c8160679a0da84d18bd2983a89e49f83e708c6f42e1a4e1d4094bf2202c",
+      "vertices": 58,
+      "triangles": 112,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "hand_palm_left",
+      "target_position": [
+        -0.565,
+        -0.19,
+        0.065
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "hand_index_left",
+      "display_name": "Left Index Finger Armor",
+      "section": "HANDS",
+      "expected_file": "hand_index_left.glb",
+      "sha256": "4dd184305e710c50b86512c7041ed5266c67a7dbf700e5757ebb8d55284ea010",
+      "vertices": 58,
+      "triangles": 112,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "hand_palm_left",
+      "target_position": [
+        -0.585,
+        -0.265,
+        0.055
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "hand_middle_left",
+      "display_name": "Left Middle Finger Armor",
+      "section": "HANDS",
+      "expected_file": "hand_middle_left.glb",
+      "sha256": "819e7ef333b06f60f8fe9a8c0b17dd824d26976459095135f2b71eabd163704c",
+      "vertices": 58,
+      "triangles": 112,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "hand_palm_left",
+      "target_position": [
+        -0.61,
+        -0.275,
+        0.05
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "hand_ring_left",
+      "display_name": "Left Ring Finger Armor",
+      "section": "HANDS",
+      "expected_file": "hand_ring_left.glb",
+      "sha256": "e712e7e09cf331b532ac551353ea7507aeb6e4148a3204ee1430e0fa33f85ae4",
+      "vertices": 58,
+      "triangles": 112,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "hand_palm_left",
+      "target_position": [
+        -0.635,
+        -0.27,
+        0.045
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "hand_little_left",
+      "display_name": "Left Little Finger Armor",
+      "section": "HANDS",
+      "expected_file": "hand_little_left.glb",
+      "sha256": "1210c8a83b2d845436b43f4d957186f97a769dfd10793e6a6d342d501ef412f5",
+      "vertices": 58,
+      "triangles": 112,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "hand_palm_left",
+      "target_position": [
+        -0.66,
+        -0.26,
+        0.04
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "hand_thumb_right",
+      "display_name": "Right Thumb Armor",
+      "section": "HANDS",
+      "expected_file": "hand_thumb_right.glb",
+      "sha256": "081c53254e6b77b7ea952ae638396c77f8a7fcbf05e033ae1c2732c0287933d0",
+      "vertices": 58,
+      "triangles": 112,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "hand_palm_right",
+      "target_position": [
+        0.565,
+        -0.19,
+        0.065
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "hand_index_right",
+      "display_name": "Right Index Finger Armor",
+      "section": "HANDS",
+      "expected_file": "hand_index_right.glb",
+      "sha256": "993e2a10f18c776fba869f2f3a099a01eca4da1558e3d6647c5e0f1c68410141",
+      "vertices": 58,
+      "triangles": 112,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "hand_palm_right",
+      "target_position": [
+        0.585,
+        -0.265,
+        0.055
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "hand_middle_right",
+      "display_name": "Right Middle Finger Armor",
+      "section": "HANDS",
+      "expected_file": "hand_middle_right.glb",
+      "sha256": "df9401d08a177476608485fe3b073292b5319141a06e1f1a83b855d032251f7c",
+      "vertices": 58,
+      "triangles": 112,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "hand_palm_right",
+      "target_position": [
+        0.61,
+        -0.275,
+        0.05
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "hand_ring_right",
+      "display_name": "Right Ring Finger Armor",
+      "section": "HANDS",
+      "expected_file": "hand_ring_right.glb",
+      "sha256": "188aa0bdd8242d8681dddc686b5c2fd930701224314a3eb87267289b29efc1e1",
+      "vertices": 58,
+      "triangles": 112,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "hand_palm_right",
+      "target_position": [
+        0.635,
+        -0.27,
+        0.045
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "hand_little_right",
+      "display_name": "Right Little Finger Armor",
+      "section": "HANDS",
+      "expected_file": "hand_little_right.glb",
+      "sha256": "f75daad7ddcea428025aa43e2b53dac80238bee76bb1c6d67df3a1ff2089bbf2",
+      "vertices": 58,
+      "triangles": 112,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "hand_palm_right",
+      "target_position": [
+        0.66,
+        -0.26,
+        0.04
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "lower_waist",
+      "display_name": "Waist Armor",
+      "section": "LOWER_BODY",
+      "expected_file": "lower_waist.glb",
+      "sha256": "8d72e17a64cdd95dd53da6119ab92df64ce16e0835c650325905a57375b7bea4",
+      "vertices": 58,
+      "triangles": 112,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "torso_abdomen",
+      "target_position": [
+        0.0,
+        0.12,
+        0.0
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "lower_hip",
+      "display_name": "Hip Armor",
+      "section": "LOWER_BODY",
+      "expected_file": "lower_hip.glb",
+      "sha256": "b2f3baa06931a1423cfd8f3bf88720039db16b45ccc7c924183a345365b365a5",
+      "vertices": 58,
+      "triangles": 112,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "lower_waist",
+      "target_position": [
+        0.0,
+        -0.04,
+        0.0
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "lower_thigh_left",
+      "display_name": "Left Thigh Armor",
+      "section": "LOWER_BODY",
+      "expected_file": "lower_thigh_left.glb",
+      "sha256": "448e0c24cfa90f1fa487cae336ed3cc2a8a0af06414c02b470d5f7b6ff8a42fd",
+      "vertices": 92,
+      "triangles": 180,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "lower_hip",
+      "target_position": [
+        -0.18,
+        -0.36,
+        0.0
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "lower_thigh_right",
+      "display_name": "Right Thigh Armor",
+      "section": "LOWER_BODY",
+      "expected_file": "lower_thigh_right.glb",
+      "sha256": "82661ded5e04dd8b61f90da2f09e296f625cfb44542507f9c566077cdda523b7",
+      "vertices": 92,
+      "triangles": 180,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "lower_hip",
+      "target_position": [
+        0.18,
+        -0.36,
+        0.0
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "lower_knee_left",
+      "display_name": "Left Knee Plate",
+      "section": "LOWER_BODY",
+      "expected_file": "lower_knee_left.glb",
+      "sha256": "16078d696fe1690628638af75140eb5d05ec0a14ae1db87eaa94a44ecffc7ca7",
+      "vertices": 58,
+      "triangles": 112,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "lower_thigh_left",
+      "target_position": [
+        -0.18,
+        -0.64,
+        0.08
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "lower_knee_right",
+      "display_name": "Right Knee Plate",
+      "section": "LOWER_BODY",
+      "expected_file": "lower_knee_right.glb",
+      "sha256": "de93c576c0bca4499458622a18f6ba3f852aef576d4249a9ffff0efc2be65673",
+      "vertices": 58,
+      "triangles": 112,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "lower_thigh_right",
+      "target_position": [
+        0.18,
+        -0.64,
+        0.08
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "lower_shin_left",
+      "display_name": "Left Shin Armor",
+      "section": "LOWER_BODY",
+      "expected_file": "lower_shin_left.glb",
+      "sha256": "26201b8afe80598bd2177460342256e3587e17a785c215d2f92feca7fe65f849",
+      "vertices": 92,
+      "triangles": 180,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "lower_knee_left",
+      "target_position": [
+        -0.18,
+        -0.94,
+        0.05
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "lower_shin_right",
+      "display_name": "Right Shin Armor",
+      "section": "LOWER_BODY",
+      "expected_file": "lower_shin_right.glb",
+      "sha256": "eed74caed22557f7e5593b576cef8f71a9de5c9e766da5c574e66c8714ba637e",
+      "vertices": 92,
+      "triangles": 180,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "lower_knee_right",
+      "target_position": [
+        0.18,
+        -0.94,
+        0.05
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "lower_calf_left",
+      "display_name": "Left Calf Armor",
+      "section": "LOWER_BODY",
+      "expected_file": "lower_calf_left.glb",
+      "sha256": "5bf7adc8bb12353ae381298c769bea35ee57d29c7d8b0dffcee0de51c42eda0c",
+      "vertices": 92,
+      "triangles": 180,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "lower_shin_left",
+      "target_position": [
+        -0.18,
+        -0.94,
+        -0.08
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "lower_calf_right",
+      "display_name": "Right Calf Armor",
+      "section": "LOWER_BODY",
+      "expected_file": "lower_calf_right.glb",
+      "sha256": "c5f77d0c78eed079f1d8296250da929427276913c4974194016356c396033673",
+      "vertices": 92,
+      "triangles": 180,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "lower_shin_right",
+      "target_position": [
+        0.18,
+        -0.94,
+        -0.08
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "lower_ankle_left",
+      "display_name": "Left Ankle Component",
+      "section": "LOWER_BODY",
+      "expected_file": "lower_ankle_left.glb",
+      "sha256": "26f29ec8bc6c494f4b8c6f9d1e821b0d0789141dc85420847ec66b6fdd98043b",
+      "vertices": 58,
+      "triangles": 112,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "lower_shin_left",
+      "target_position": [
+        -0.18,
+        -1.18,
+        0.0
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "lower_ankle_right",
+      "display_name": "Right Ankle Component",
+      "section": "LOWER_BODY",
+      "expected_file": "lower_ankle_right.glb",
+      "sha256": "29f5d4164e36aaacb166943ff509c50c362b7cdd6d486f363c9bac80e81d87ef",
+      "vertices": 58,
+      "triangles": 112,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "lower_shin_right",
+      "target_position": [
+        0.18,
+        -1.18,
+        0.0
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "lower_boot_left",
+      "display_name": "Left Armored Boot",
+      "section": "LOWER_BODY",
+      "expected_file": "lower_boot_left.glb",
+      "sha256": "656abe07f890997cfe0c4be4ba5c87ab94f7f28975aa2fb0bd9eeeba30b90c0f",
+      "vertices": 92,
+      "triangles": 180,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "lower_ankle_left",
+      "target_position": [
+        -0.18,
+        -1.32,
+        0.07
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    },
+    {
+      "component_id": "lower_boot_right",
+      "display_name": "Right Armored Boot",
+      "section": "LOWER_BODY",
+      "expected_file": "lower_boot_right.glb",
+      "sha256": "728adcb77e7079d719169de52759f076a10a754571d501a5703eda7b1222e7f5",
+      "vertices": 92,
+      "triangles": 180,
+      "has_normals": true,
+      "has_uvs": true,
+      "has_pbr_material": true,
+      "has_pbr_textures": true,
+      "parent_id": "lower_ankle_right",
+      "target_position": [
+        0.18,
+        -1.32,
+        0.07
+      ],
+      "target_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position_tolerance": 0.24,
+      "rotation_tolerance": 28.0,
+      "asset_origin": "original_anatomical_gltf2_pbr_textured"
+    }
+  ]
+}
